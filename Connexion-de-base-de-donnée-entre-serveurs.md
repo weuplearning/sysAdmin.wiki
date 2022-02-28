@@ -33,8 +33,6 @@ Puis étape V
 
 Pour tester le fonctionnement : connexion à django admin du serveur 2 avec les identifiants de serveur 1. 
 
-## Réplication de base de BDD mysql master / master
-
 # MongoDB
  
 ## Connexion de serveur 2 sur la base de donnée mongo de serveur 1  
@@ -53,6 +51,5 @@ Ne pas faire II.5
 
 Pour la partie III, si serveur 2 n'est pas un clone de serveur 1 il faudra mettre à jour 'host' et 'password', IDEM pour la vairable MONGOHQ_URL.  
 
-## Réplication de BDD mongo primary / secondary 
 
 
