@@ -12,11 +12,12 @@ Ajouter la clé suivante (test sur koa-qualif avec linkingcities)  :
 			"certificate_height": 783,
 			"name_position_x": 520,
 			"font_size": 32,
-                        "font_color": [255, 255, 255],
-			"date": true,
+                        "font_color": [30, 139, 195],
+			"date": "Certificat d\u00e9livr\u00e9 \u00e0 Paris, le ",
 			"date_lang": "en",
 			"date_position_x": 183,
 			"date_position_y": 352,
+                        "font_color_2": [255, 255, 255],
 			"font_size_2": 15,
 			"font_name": "OpenSans",
 			"font_url": "/edx/var/edxapp/media/microsites/linkingcities/Oxygen-Regular.ttf",
@@ -34,7 +35,8 @@ La clé `font_color` prend en valeur une liste de trois valeur pour RGB.
 Si il est nécessaire d'écrire en gras il suffit d'utiliser une font au format Bold.  
 Il est possible d'ajouter une clé `name_position_y`, si celle-ci est manquante le texte sera centré.  
 Le même fonctionnement est possible pour `date_position_y`.  
-`font_size_2` correspond à la taille de police utilisée pour la date.  
+`date` correspond à la phrase à afficher avant la date.   
+`font_size_2` et `font_color_2` correspondent à la taille et la couleur de police utilisés pour la date.  
 Il est possible d'ajouter une clé `date_lang` avec pour valeur `en`. Le format de la date sera alors modifié (si manquant la valeur par défaut sera `fr`).  
 Par défaut, le prénom de l'utilisateur est en capitalize() et le nom en upper(), pour modifier cela il faudra modifier le script _views.py_ .
 
