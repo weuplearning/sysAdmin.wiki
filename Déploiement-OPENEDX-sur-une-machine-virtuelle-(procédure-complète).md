@@ -1,8 +1,10 @@
 # Installation d'une machine virtuelle sur ProxMox
 
+Choisir le serveur sur lequel on veut installer la VM et cliquer sur 'Create VM'
+
 ## Configuration de la VM
 * Géneral : **Name** : nom de la VM
-* OS : **ISO image** : ubuntu-20.04.2-live-server-amd64.iso
+* OS : **Storage** : local, **ISO image** : ubuntu-20.04.2-live-server-amd64.iso
 * System : **Graphic card** : standard VGA
 * Hard Disk : **Disk size (GiB)** : 50 (100 pour un environnement de prod)
 * CPU : -
@@ -26,7 +28,7 @@ Exemple pour la création de Koa-prod-8 sur le serveur ns3189238 :
 
 * Subnet : 172.16.0.0/12
 * Adress : 172.16.5.138 (5 : numéro de serveur Proxmox et 138 : numéro de la VM)
-* Gateway : 172.16.5.1
+* Gateway : 172.16.5.**254** (le gateway se termine par .254)
 * Name servers :  213.186.33.99  
 
 On peut s'inspirer de la configuration d'une VM déja créee :  
@@ -54,6 +56,33 @@ Puis **Reboot now**
 Pour détruire la VM et en créer une autre :  
 A faire avec précaution, surtout sur le cluster de Vm où elles sont toutes accessibles :  [remove VM](https://bobcares.com/blog/proxmox-delete-virtual-machine/)
  
+
+***
+
+# Ajout d'une IP fail-over
+
+### Créer l'IPFO et l'adresse MAC
+
+Se rendre sur OVH, aller dans **Bare Metal Cloud** puis **IP**
+Dans _Service_ : choisir le noeud correspondant puis **Order additional IPs** (2€ HT)
+Pour cette IP, cliquer sur Actions (...) puis **Add Virtual Mac**
+
+### Configurer la VM
+
+Il va falloir renseigner cette adresse Mac sur la VM en passant par Proxmox,
+Sélectionner la VM en question > **Hardware** > **Network Device** > **Edit**
+
+Enfin il va falloir mettre à jour l'IP dans le fichier via la console (directement via Proxmox)
+
+Le fichier cible se trouve ici 
+`/etc/netplan/00-installer-config.yaml`
+il va falloir prendre exemple sur ce qui est en place pour koa-qualif (par exemple) ou tout autre serveur dans une configuration similaire (derrière tic mais pas rotonde, etc.)  
+
+pour prendre en compte les modifications apportées on utilise la commande suivante : 
+`sudo netplan apply`  
+comme décrit sur : 
+https://www.scaleway.com/en/docs/dedibox-network/network/how-to/configure-network-netplan/
+
 
 ***
 
