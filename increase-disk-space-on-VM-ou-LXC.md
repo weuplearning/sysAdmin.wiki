@@ -13,4 +13,4 @@ Go on this [link](https://memo-linux.com/proxmox-etendre-lespace-disque-avec-lvm
 
 # Tuto step by step to increase disk space on proxmox VM (06/07/22 - quentin)
 
-https://weuplearningcom.sharepoint.com/:b:/s/IT/ERL-bKGdpMxOsXsLIcCgbK0BQQrTH7CbKJPoEKTTERGlwA?e=XcxYwY
+https://weuplearningcom.sharepoint.com/:b:/s/IT/EQuLn7CoZYRPopnb8nf7zs4Bsz6Ww-mJDOuvUOIUVHT5wA?e=RwVznR
