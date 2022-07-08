@@ -1,9 +1,9 @@
 # For a VM:  
 
-Increasing disk space on a VM can differe quite a lot depending on your linux distribution, ubuntu version, and even the way you configured your vm at first installation.
+Increasing disk space on a VM can differe quite a lot depending on your linux distribution, ubuntu version, and even the way you configured your vm during the first installation.
 
 
-So here are 2 tutos for increasing space disk. One for ubuntu 20.04 with ext4 partition, the other for ubuntu 16.04 with an lvm partition
+So here are 2 tutos about increasing space disk. One for ubuntu 20.04 with ext4 partition, the other for ubuntu 16.04 with an lvm partition
 
 ***
 
