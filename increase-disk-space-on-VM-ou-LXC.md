@@ -20,6 +20,8 @@ Follow the steps of this tuto [link](https://weuplearningcom.sharepoint.com/:b:/
 
 Follow the steps of this tuto which is specific for pprod1 and app1 [link](https://weuplearningcom.sharepoint.com/:b:/s/IT/ESkvY0H7qHBLgZZ_ta_3TTABGeVMChb4aJ_40viKpUxrpQ?e=z55tQj)
 
+For a generic tuto about lvm partition ... it's on the way.
+
 ***
 
 # For a container:  
