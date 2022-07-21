@@ -10,7 +10,7 @@ One for ubuntu 20.04 with ext4 partition, the other for ubuntu 16.04 with an lvm
 
 **Ubuntu 20.04 (koa-qualif) - ext4 type partition** _(which is a standard configuration)_
 
-Follow the steps of this [link](https://weuplearningcom.sharepoint.com/:b:/s/IT/ERx3TWvThaxApmgTAjamsHEBZY4bB831LYEXN62LJp3YXQ?e=Xv13yn)
+Follow the steps of this tuto [link](https://weuplearningcom.sharepoint.com/:b:/s/IT/ERx3TWvThaxApmgTAjamsHEBZY4bB831LYEXN62LJp3YXQ?e=Xv13yn)
 
 
 ***
@@ -18,11 +18,7 @@ Follow the steps of this [link](https://weuplearningcom.sharepoint.com/:b:/s/IT/
 
 **Ubuntu 16.04 - lvm type partition**
 
-Go on this [link](https://memo-linux.com/proxmox-etendre-lespace-disque-avec-lvm/) and follow all the step  
-
-replace `dmesg | grep vda` by `dmesg | grep sda`  
-
-and replace all the occurence of `vda` by `sda`
+Follow the steps of this tuto which is specific for pprod1 and app1 [link](https://weuplearningcom.sharepoint.com/:b:/s/IT/ESkvY0H7qHBLgZZ_ta_3TTABGeVMChb4aJ_40viKpUxrpQ?e=z55tQj)
 
 ***
 
