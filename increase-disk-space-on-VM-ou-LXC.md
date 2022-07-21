@@ -10,7 +10,7 @@ One for ubuntu 20.04 with ext4 partition, the other for ubuntu 16.04 with an lvm
 
 **Ubuntu 20.04 (koa-qualif) - ext4 type partition**
 
-Follow the steps of this tuto [link](https://weuplearningcom.sharepoint.com/:b:/s/IT/ERx3TWvThaxApmgTAjamsHEBZY4bB831LYEXN62LJp3YXQ?e=Xv13yn)
+Follow the steps of this tuto : [link](https://weuplearningcom.sharepoint.com/:b:/s/IT/ERx3TWvThaxApmgTAjamsHEBZY4bB831LYEXN62LJp3YXQ?e=Xv13yn)
 
 
 ***
@@ -18,9 +18,9 @@ Follow the steps of this tuto [link](https://weuplearningcom.sharepoint.com/:b:/
 
 **Ubuntu 16.04 (app1, pprod1..) - lvm type partition**
 
-For a generic tuto about lvm partition ... it's on the way.
+For a generic tuto about lvm partition : ... it's on the way.
 
-For a very specific tuto for pprod1 and app1 [link](https://weuplearningcom.sharepoint.com/:b:/s/IT/ESkvY0H7qHBLgZZ_ta_3TTABGeVMChb4aJ_40viKpUxrpQ?e=z55tQj)
+For a very specific tuto for pprod1 and app1 : [link](https://weuplearningcom.sharepoint.com/:b:/s/IT/ESkvY0H7qHBLgZZ_ta_3TTABGeVMChb4aJ_40viKpUxrpQ?e=z55tQj)
 
 ***
 
