@@ -8,7 +8,7 @@ One for ubuntu 20.04 with ext4 partition, the other for ubuntu 16.04 with an lvm
 
 ***
 
-**Ubuntu 20.04 (koa-qualif) - ext4 type partition** _(standard)_
+**Ubuntu 20.04 (koa-qualif) - ext4 type partition**
 
 Follow the steps of this tuto [link](https://weuplearningcom.sharepoint.com/:b:/s/IT/ERx3TWvThaxApmgTAjamsHEBZY4bB831LYEXN62LJp3YXQ?e=Xv13yn)
 
