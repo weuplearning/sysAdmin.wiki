@@ -8,6 +8,7 @@ ssh NOM-DU-SERVEUR
 
 2. Supprimer les enrollment puis le cours 
 Il faudra renseigner la variable **COURSE_ID**.  
+
 Pour **Ficus**:
 
 ```
