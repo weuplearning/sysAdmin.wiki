@@ -1,1 +1,0 @@
-Lien vers le [github](https://github.com/WMaksim/edx-platform/wiki/GlusterFS) de Maksim
